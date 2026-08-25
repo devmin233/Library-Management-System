@@ -1,0 +1,16 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Local environment overrides (if you choose to use one)
+.env
+
+# Screenshot-capture tooling artifacts (not required to run the app)
+tools/node_modules/
